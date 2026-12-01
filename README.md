@@ -8,6 +8,8 @@ Ask a question or request a review in a GitHub pull request. Hattrick researches
 
 - Prioritized findings linked to relevant code.
 - Perfectly simplified code review breakdown with a detailed report you can open when needed
+- Help correct code from Codex, Claude, or another coding agent when it gets stuck on a problem.
+- Why each issue matters, with supporting examples to help you grow your skills.
 - Supporting sources you can inspect to understand the recommendation.
 
 [See a real PR review](https://www.hattrickai.io/examples#github-review-examples) · [Install Hattrick](https://www.hattrickai.io/action/account)
