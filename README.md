@@ -7,7 +7,7 @@
 Ask a question or request a review in a GitHub pull request. Hattrick researches the code and replies with:
 
 - Prioritized findings linked to relevant code.
-- Why each issue matters, with suggested fixes and code examples.
+- Perfectly simplified code review breakdown with a detailed report you can open when needed
 - Supporting sources you can inspect to understand the recommendation.
 
 [See a real PR review](https://www.hattrickai.io/examples#github-review-examples) · [Install Hattrick](https://www.hattrickai.io/action/account)
