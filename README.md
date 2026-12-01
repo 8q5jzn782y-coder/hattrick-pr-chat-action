@@ -10,7 +10,26 @@ Ask a question or request a review in a GitHub pull request. Hattrick researches
 - Why each issue matters, with suggested fixes and code examples.
 - Supporting sources you can inspect to understand the recommendation.
 
-[See a real PR review](https://www.hattrickai.io/examples) · [Install Hattrick](https://www.hattrickai.io/action/account)
+[See a real PR review](https://www.hattrickai.io/examples#github-review-examples) · [Install Hattrick](https://www.hattrickai.io/action/account)
+
+## PR example
+
+A webhook-worker review identified bypassed retry schedules and an expired worker completing a reclaimed job.
+
+<details>
+<summary>See the question and Hattrick's reply in GitHub</summary>
+
+**The question**
+
+![A GitHub PR comment asking Hattrick to review webhook retries and concurrent workers.](https://www.hattrickai.io/examples/github-review/review-question.png)
+
+**Hattrick's reply**
+
+![Hattrick's GitHub reply with prioritized findings, code-line references, and a retry-scheduling fix.](https://www.hattrickai.io/examples/github-review/review-findings.png)
+
+[See the code examples and supporting sources](https://www.hattrickai.io/examples#github-review-examples).
+
+</details>
 
 ## Get started
 
