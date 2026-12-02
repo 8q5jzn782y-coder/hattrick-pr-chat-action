@@ -12,7 +12,7 @@ Ask a question or request a review in a GitHub pull request. Hattrick researches
 - Why each issue matters, with supporting examples to help you grow your skills.
 - Supporting sources you can inspect to understand the recommendation.
 
-[See a real PR review](https://www.hattrickai.io/examples#github-review-examples) · [Install Hattrick](https://www.hattrickai.io/action/account)
+[Install Hattrick on GitHub](https://github.com/apps/hattrick-action/installations/new) · [See a real PR review](https://www.hattrickai.io/examples#github-review-examples)
 
 ## PR example
 
@@ -35,14 +35,15 @@ A webhook-worker review identified bypassed retry schedules and an expired worke
 
 ## Get started
 
-1. Open your [account page](https://www.hattrickai.io/action/account), sign in, and install the Hattrick GitHub App on your chosen repositories.
-2. Leave a PR comment with a question:
+1. [Install Hattrick on GitHub](https://github.com/apps/hattrick-action/installations/new) and select the repositories you want reviewed.
+2. GitHub sends you back to Hattrick. Sign in on that page, then choose **Connect GitHub installation**. Your selected repositories will appear under **Repositories** in your account.
+3. Open a pull request in one of those repositories and leave a comment with your question.
 
 ```text
 /hattrick Could this change lose a queued job during shutdown?
 ```
 
-Or request a review:
+Or request a review of the changes.
 
 ```text
 /hattrick review
@@ -52,7 +53,9 @@ You can also comment on selected changed lines. Hattrick reads the PR code and r
 
 ## Credits
 
-Credits cost **$1 each**, with a **three-credit minimum purchase**. Usage depends on the research required; a review can use multiple credits. **Purchased credits never expire.**
+The free trial gives you **4 credits a day for 7 days**. Unused trial credits do not roll over.
+
+Each completed review costs **at least 1 credit**. Larger reviews can use more. Purchased credits cost **$1 each**, with a **$3 minimum purchase**, and never expire.
 
 Choose your response language in your account settings, or add `[language: Español]` after `/hattrick` in your comment.
 
