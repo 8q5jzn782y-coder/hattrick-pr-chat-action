@@ -1,6 +1,6 @@
 # Hattrick
 
-[![Hattrick hat logo](https://www.hattrickai.io/magic-hat.png)](https://www.hattrickai.io/)
+<a href="https://www.hattrickai.io/"><img src="https://www.hattrickai.io/magic-hat.png" alt="Hattrick hat logo" width="160"></a>
 
 ***PILOT***
 
