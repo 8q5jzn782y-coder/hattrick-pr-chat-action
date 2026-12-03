@@ -1,5 +1,7 @@
 # Hattrick
 
+[![Hattrick hat logo](https://www.hattrickai.io/magic-hat.png)](https://www.hattrickai.io/)
+
 ***PILOT***
 
 **Understand what can break before you merge.**
