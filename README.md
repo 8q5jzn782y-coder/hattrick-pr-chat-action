@@ -8,9 +8,13 @@
 
 Hattrick researches your PR and shows where your code could be modernized and why each update matters. It organizes the findings in GitHub and includes examples you can learn from. Open the in-depth report at the bottom of each completed answer.
 
-**Paid reports start at $1. Purchased credits never expire.**
+[Jump to setup](#get-started)
 
-[See a real PR review](https://www.hattrickai.io/examples#github-review-examples)
+<img src="https://www.hattrickai.io/examples/github-review/review-findings.png" alt="Hattrick's reply in a GitHub pull request with a prioritized finding, linked code lines, and a link to the full report" width="640">
+
+[See the question and full example](https://www.hattrickai.io/examples#github-review-examples)
+
+**Paid reports start at $1. Purchased credits never expire.**
 
 ## Get started
 
