@@ -8,7 +8,9 @@
 
 Hattrick researches your PR and shows where your code could be modernized and why each update matters. It organizes the findings in GitHub and includes examples you can learn from. Open the in-depth report at the bottom of each completed answer.
 
-[Jump to setup](#get-started)
+**[Install the Hattrick GitHub App](https://github.com/apps/hattrick-action/installations/new)** · [Setup instructions](#get-started)
+
+Use `/hattrick` directly in a PR comment without a workflow file.
 
 <img src="https://www.hattrickai.io/examples/github-review/review-findings.png" alt="Hattrick's reply in a GitHub pull request with a prioritized finding, linked code lines, and a link to the full report" width="640">
 
