@@ -4,36 +4,11 @@
 
 ***PILOT***
 
-**Understand what can break before you merge.**
+**Code review that performs high level research for every question.**
 
-Ask a question or request a review in a GitHub pull request. Hattrick researches the code and replies with:
+Modernize your work today.
 
-- Prioritized findings linked to relevant code.
-- Perfectly simplified code review breakdown with a detailed report you can open when needed
-- Help correct code from Codex, Claude, or another coding agent when it gets stuck on a problem.
-- Why each issue matters, with supporting examples to help you grow your skills.
-- Supporting sources you can inspect to understand the recommendation.
-
-[Install Hattrick on GitHub](https://github.com/apps/hattrick-action/installations/new) · [See a real PR review](https://www.hattrickai.io/examples#github-review-examples)
-
-## PR example
-
-A webhook-worker review identified bypassed retry schedules and an expired worker completing a reclaimed job.
-
-<details>
-<summary>See the question and Hattrick's reply in GitHub</summary>
-
-**The question**
-
-![A GitHub PR comment asking Hattrick to review webhook retries and concurrent workers.](https://www.hattrickai.io/examples/github-review/review-question.png)
-
-**Hattrick's reply**
-
-![Hattrick's GitHub reply with prioritized findings, code-line references, and a retry-scheduling fix.](https://www.hattrickai.io/examples/github-review/review-findings.png)
-
-[See the code examples and supporting sources](https://www.hattrickai.io/examples#github-review-examples).
-
-</details>
+[See a real PR review](https://www.hattrickai.io/examples#github-review-examples)
 
 ## Get started
 
