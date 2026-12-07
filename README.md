@@ -4,9 +4,11 @@
 
 ***PILOT***
 
-**Code review that performs high level research for every question.**
+**Code review that performs high-level research for every question.**
 
-Modernize your work today.
+Hattrick researches your PR and shows where your code could be modernized and why each update matters. It organizes the findings in GitHub and includes examples you can learn from. Open the in-depth report at the bottom of each completed answer.
+
+**Paid reports start at $1. Purchased credits never expire.**
 
 [See a real PR review](https://www.hattrickai.io/examples#github-review-examples)
 
